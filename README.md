@@ -17,6 +17,8 @@ Project files will be organized by engineering discipline as they are published.
 ```text
 XD-BOX/
   README.md
+  architecture/
+    teleoperation/
   docs/
     architecture.md
   mechanical/
@@ -31,6 +33,8 @@ The architecture document describes the purpose of each directory. Directories w
 ## Documentation
 
 [Project architecture and file organization](docs/architecture.md)
+
+[PiPER SDK integration, trajectory recording and replay](architecture/teleoperation/README.md)
 
 ## Project updates
 

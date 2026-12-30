@@ -10,6 +10,7 @@ The mechanical scope covers the assembly layout, mounting interfaces, component 
 
 | Directory | Material to be added with the corresponding project update |
 | --- | --- |
+| `architecture/teleoperation/` | PiPER SDK integration, recording and replay architecture, and bug investigation |
 | `mechanical/` | Editable CAD assemblies and parts, STEP and STL exports, drawings, and assembly documentation |
 | `electronics/` | Electrical schematics, wiring diagrams, and component lists |
 | `firmware/` | Embedded sources and board-specific build documentation |
